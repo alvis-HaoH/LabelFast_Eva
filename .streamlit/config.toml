@@ -1,0 +1,6 @@
+[server]
+maxUploadSize = 2048
+disconnectedSessionTTL = 3600
+scriptHealthCheckEnabled = false
+websocketPingInterval = 30
+maxMessageSize = 500

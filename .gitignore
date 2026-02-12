@@ -1,0 +1,119 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Data directories - ignore all contents but keep structure
+asr_datas/*
+!asr_datas/.gitkeep
+
+gen_datas/*
+!gen_datas/.gitkeep
+
+infer_datas/*
+!infer_datas/.gitkeep
+
+测试用数据/*
+!测试用数据/.gitkeep
+
+doc_image_for_2md/*
+!doc_image_for_2md/.gitkeep
+
+temp_images/*
+!temp_images/.gitkeep
+
+# Large data files and archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Image files (if you want to exclude all images)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.bmp
+# *.tiff
+# *.webp
+
+# Project-specific
+# 忽略仓库根目录下的 AGENTS.md（gitignore 不支持绝对路径）
+/AGENTS.md
+# 忽略 eval_agents/user_projects 目录内容，但保留 .gitkeep
+/eval_agents/user_projects/*
+!/eval_agents/user_projects/.gitkeep
+
+# 忽略 eval_agents/.npm 目录的变动
+/eval_agents/.npm/
+
+# 忽略 eval_agents/skills 目录内容，但保留 .gitkeep
+/eval_agents/skills/*
+!/eval_agents/skills/.gitkeep
+
+# Sensitive local config
+/config/settings.py
+/config/settings_*.py
+!/config/settings_template.py
+
+# Runtime daemon state
+/daemon/asr_daemon.out
+/daemon/asr_daemon.pid
+/daemon/asr_daemon.log

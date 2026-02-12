@@ -1,0 +1,29 @@
+# Web应用框架
+streamlit==1.50.0
+
+# 数据处理
+pandas>=1.5.0
+numpy>=1.22.0
+
+# API通信
+requests>=2.28.0
+openai>=1.0.0
+backoff>=2.2.1
+agno==1.8.1
+mcp>=1.2.0
+
+# 文件处理
+toml>=0.10.2
+jinja2>=3.1.2
+
+# 对象存储文件系统
+tosfs>=0.1.0
+
+# 额外依赖
+tqdm>=4.62.0
+Pillow>=9.0.0
+mammoth>=1.4.0
+PyMuPDF>=1.21.0
+openpyxl>=3.0.0
+xlrd>=2.0.0
+scikit-learn>=1.2.0
